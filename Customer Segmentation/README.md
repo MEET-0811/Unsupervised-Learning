@@ -355,7 +355,7 @@ The video shows the notebook and clustering plots on screen with a face-cam over
 
 ## 16. Author
 
-**TODO: Your name** | Grid ID: TODO | [GitHub](https://github.com/TODO) | [LinkedIn](https://linkedin.com/in/TODO)
+**TODO: MEET DODIYA** | Grid ID: 12062 | [GitHub](https://github.com/MEET-0811) | [LinkedIn](https://www.linkedin.com/in/meet-dodiya-1031a6402/)
 
 <div align="center">
 
